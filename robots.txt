@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://efand.github.io/yosefpicks/sitemap.xml
